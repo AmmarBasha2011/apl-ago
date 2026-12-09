@@ -3,7 +3,7 @@
  "package": "ago",
  "version": "1.0.0",
  "title": "مكتبة ago للغة APL",
- "description": "مكتبة ago للغة APL. كلمات عربية للغة APL تلف حزمة ago.",
+ "description": "تحويل الفروق الزمنية إلى نص مقروء بأسماء عربية: من التاريخ إلى صيغة مفهومة.",
  "entry": "ago_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
